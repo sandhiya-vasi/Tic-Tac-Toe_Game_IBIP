@@ -56,6 +56,15 @@ Both versions include a **scoreboard**:
 
 ---
 
+## 🎯 Outcomes
+- Built a **functional Python terminal game** with replay and scoreboard.  
+- Designed a **web dashboard version** using HTML, CSS, and JavaScript.  
+- Practiced **modular coding** and separation of logic/UI.  
+- Strengthened skills in **Python, JavaScript, and front-end design**.  
+- Produced a **professional README.md** for GitHub showcasing project documentation.
+  
+---
+
 ## 📈 Overall Result 
 **Overall Result: ~91%**  
 The project is **well‑structured, functional, and presentation‑ready**, with room for enhancements like AI opponent, persistent score saving, and UI animations to reach closer to 100%.
